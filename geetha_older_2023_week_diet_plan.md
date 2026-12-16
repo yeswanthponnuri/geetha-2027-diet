@@ -7,8 +7,6 @@
 ## Baseline Profile & Starting Measurements
 
 ### Basic Details
-* **Age:** 22 years
-* **Height:** 5'4"
 * **Starting Weight:** 72.85 kg
 * **Final Weight:** 60.0 kg
 
